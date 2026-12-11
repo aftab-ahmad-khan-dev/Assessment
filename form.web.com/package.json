@@ -1,11 +1,15 @@
 {
   "name": "form-assessment",
+  "engines": {
+    "node": ">=26.15.0",
+    "npm": ">=11.21.3"
+  },
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "vite",
+    "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
